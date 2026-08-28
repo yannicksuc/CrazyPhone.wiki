@@ -98,4 +98,4 @@ must stay identical between files.
 
 - **[Simple Voice Chat](https://modrepo.de/minecraft/voicechat)** by [henkelmax](https://github.com/henkelmax):
   the voice engine calls and voice messages are built on top of (NeoForge only).
-- Original `crazythings` project: source of the feature set and assets this mod ports and rebuilds.
+- Original `crazythings` project (also mine): source of the feature set and assets this mod ports and rebuilds.

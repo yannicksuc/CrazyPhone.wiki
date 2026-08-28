@@ -39,7 +39,7 @@ See [Mayor Election](Mayor-Election) for how the feature itself works in-game.
 | `/crazyphone mayor votes clear <number>` | 4 | Clear a single player's vote (e.g. to let them re-vote). |
 | `/crazyphone mayor candidate add <number>` | 4 | Register a phone number as a mayor candidate. |
 | `/crazyphone mayor candidate remove <number>` | 4 | Remove a mayor candidate. |
-| `/crazyphone mayor candidate program <number>` | 4 | Attach the image currently held in hand as that candidate's campaign poster. **NeoForge only** - stays gated until the native camera integration replaces the old image-item dependency this leaf still uses. |
+| `/crazyphone mayor candidate program <number>` | 4 | Attach the image currently held in hand as that candidate's campaign poster. **NeoForge only** for now - simply not yet ported to Fabric. |
 
 ## Debug (Fabric, dev builds only)
 

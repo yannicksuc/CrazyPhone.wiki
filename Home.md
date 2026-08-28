@@ -5,7 +5,7 @@ an optional mayor election, and an optional [Simple Voice Chat](https://modrepo.
 integration (calls + voice messages). Built with [Stonecutter](https://stonecutter.kikugie.dev/) on a
 single shared source tree targeting both **NeoForge** and **Fabric**, across several Minecraft versions.
 
-> CrazyPhone is a standalone, hand-written rewrite of the smartphone feature originally found in the
+> CrazyPhone is a standalone, hand-written rewrite of the smartphone feature originally found in my own
 > **crazythings** mod. It keeps the same look and core features, but the codebase was re-architected -
 > most importantly to fix a server-crashing data growth bug. See [Architecture](Architecture) for why.
 
