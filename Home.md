@@ -1,9 +1,11 @@
 # CrazyPhone
 
-A held-item smartphone: contacts, group texting, a native camera with photos/albums, sneak-presenting,
-an optional mayor election, and an optional [Simple Voice Chat](https://modrepo.de/minecraft/voicechat)
-integration (calls + voice messages). Built with [Stonecutter](https://stonecutter.kikugie.dev/) on a
-single shared source tree targeting both **NeoForge** and **Fabric**, across several Minecraft versions.
+A held-item smartphone: contacts, group texting with pixel-art emoji (paste a real Unicode emoji,
+type a `:shortcode:`, or a classic emoticon like `:)`/`<3` - converts live as you type, no separate
+resource pack needed), a native camera with photos/albums, sneak-presenting, an optional mayor election,
+and an optional [Simple Voice Chat](https://modrepo.de/minecraft/voicechat) integration (calls + voice
+messages). Built with [Stonecutter](https://stonecutter.kikugie.dev/) on a single shared source tree
+targeting both **NeoForge** and **Fabric**, across several Minecraft versions.
 
 > CrazyPhone is a standalone, hand-written rewrite of the smartphone feature originally found in my own
 > **crazythings** mod. It keeps the same look and core features, but the codebase was re-architected -
