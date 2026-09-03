@@ -25,57 +25,9 @@ demand, never broadcast.
 One shared `src/main/java` tree, preprocessed per target by [Stonecutter](https://stonecutter.kikugie.dev/)
 (`//? if fabric` / `//? if neoforge`, plus per-version checks) into 9 build targets.
 
-### Maintenance status
-
-Quick per-target answer to "is this still getting updates" - separate from the detailed per-feature table
-below.
-
-| Target | Status |
-|---|---|
-| NeoForge 1.21.1 | 🟢 Actively maintained - primary NeoForge target |
-| Fabric 1.21.1 | 🟢 Actively maintained - primary Fabric target |
-| NeoForge 26.1 | 🟢 Actively maintained |
-| Fabric 26.1 | 🟢 Actively maintained |
-| NeoForge 1.21.10 | ⚪ Frozen - unmaintained indefinitely (since 2026-09-03) |
-| NeoForge 1.20.4 | ⚪ Frozen - unmaintained indefinitely (since 2026-09-02), local builds only |
-| Fabric 1.20.1 | ⚪ Not functional - phone networking needs an API absent before 1.20.5, no active work planned |
-| NeoForge 26.2 | 🟡 Work in progress - doesn't compile yet |
-| Fabric 26.2 | 🟡 Work in progress - doesn't compile yet |
-
-Only the 🟢 targets get new features and bugfixes going forward.
-
-### Per-feature parity
-
-| | NeoForge 1.20.4 *(unmaintained)* | NeoForge 1.21.1 | NeoForge 1.21.10 *(unmaintained)* | NeoForge 26.1 | NeoForge 26.2 | Fabric 1.20.1 | Fabric 1.21.1 | Fabric 26.1 | Fabric 26.2 |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Phone, messaging, contacts, groups | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
-| Mayor election | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
-| Native camera (capture/viewer/photo item/My Photos) | ✅ | ✅ | — *(pending)* | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
-| Sneak-presenting (hold a photo up, two-hand grip) | ✅ | ✅ | — *(pending)* | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
-| Selfie mode (camera/arm/head on a selfie stick) | — | ✅ | — | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
-| Voice calls & voice messages | ✅ *(SVC)* | ✅ *(SVC)* | ✅ *(SVC)* | ✅ *(SVC)* | — *(pending)* | — | — | — | — |
-| Soulbound enchantment | — | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
-| Runtime-configurable settings | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | — | — | — |
-
-- **NeoForge 1.21.10**'s camera and sneak-presenting features compile but don't work yet: Mojang reworked
-  both item rendering and the screenshot/texture APIs the native pipeline uses on that version. This target
-  is now frozen/unmaintained, so this gap won't be revisited.
-- **NeoForge 26.1** compiles clean and is fully live-tested (native camera, sneak-presenting, selfie mode,
-  voice calls) - the newest fully-verified target.
-- **NeoForge 26.2** doesn't compile yet - blocked on the same item-rendering API migration 26.1 needed, not
-  yet finished for this node.
-- **Fabric 1.20.1** is a walking skeleton for now - the item exists and registers, but the phone's
-  networking layer needs an API (`CustomPacketPayload`) that doesn't exist before 1.20.5, so none of the
-  screens/messaging/camera work yet on that specific version.
-- **Fabric 1.21.1** has the core feature set, the native camera pipeline (including punch-to-shoot,
-  standalone capture, and My Photos), sneak-presenting, selfie mode, and the Soulbound enchantment - but no
-  voice calls/messages, since [Simple Voice Chat](https://modrepo.de/minecraft/voicechat) integration
-  hasn't been ported to Fabric yet.
-- **Fabric 26.1** compiles clean and is live-tested, with full parity with NeoForge 26.1 except voice
-  calls/messages (same Fabric SVC gap as 1.21.1).
-- **Fabric 26.2** doesn't compile yet - blocked on the same item-rendering API migration 26.1/26.2 needed,
-  plus its own Fabric-specific registration gap (no `BuiltinItemRendererRegistry`-equivalent wired up for
-  the new API yet).
+The maintenance-status table and the detailed per-target/per-feature parity table live in one place only,
+the README, to avoid the two drifting out of sync with each other:
+[**Platforms & versions**](https://github.com/yannicksuc/CrazyPhone#-platforms--versions).
 
 ## Project structure
 
