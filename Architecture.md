@@ -48,13 +48,13 @@ Only the 🟢 targets get new features and bugfixes going forward.
 
 | | NeoForge 1.20.4 *(unmaintained)* | NeoForge 1.21.1 | NeoForge 1.21.10 *(unmaintained)* | NeoForge 26.1 | NeoForge 26.2 | Fabric 1.20.1 | Fabric 1.21.1 | Fabric 26.1 | Fabric 26.2 |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Phone, messaging, contacts, groups | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
-| Mayor election | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
-| Native camera (capture/viewer/photo item/My Photos) | ✅ | ✅ | — *(pending)* | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
-| Sneak-presenting (hold a photo up, two-hand grip) | ✅ | ✅ | — *(pending)* | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
+| Phone, messaging, contacts, groups | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
+| Mayor election | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
+| Native camera (capture/viewer/photo item/My Photos) | ✅ | ✅ | — *(pending)* | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
+| Sneak-presenting (hold a photo up, two-hand grip) | ✅ | ✅ | — *(pending)* | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
 | Selfie mode (camera/arm/head on a selfie stick) | — | ✅ | — | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
 | Voice calls & voice messages | ✅ *(SVC)* | ✅ *(SVC)* | ✅ *(SVC)* | ✅ *(SVC)* | — *(pending)* | — | — | — | — |
-| Soulbound enchantment | — | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
+| Soulbound enchantment | — | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
 | Runtime-configurable settings | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | — | — | — |
 
 - **NeoForge 1.21.10**'s camera and sneak-presenting features compile but don't work yet: Mojang reworked
@@ -71,10 +71,11 @@ Only the 🟢 targets get new features and bugfixes going forward.
   standalone capture, and My Photos), sneak-presenting, selfie mode, and the Soulbound enchantment - but no
   voice calls/messages, since [Simple Voice Chat](https://modrepo.de/minecraft/voicechat) integration
   hasn't been ported to Fabric yet.
-- **Fabric 26.1** has full parity with NeoForge 26.1 on everything except voice calls/messages (same Fabric
-  SVC gap as 1.21.1).
-- **Fabric 26.1 / 26.2**'s remaining gap on the item-rendering rework and their own Fabric-specific
-  registration piece is tracked separately for 26.2; 26.1 itself is fully caught up.
+- **Fabric 26.1** compiles clean and is live-tested, with full parity with NeoForge 26.1 except voice
+  calls/messages (same Fabric SVC gap as 1.21.1).
+- **Fabric 26.2** doesn't compile yet - blocked on the same item-rendering API migration 26.1/26.2 needed,
+  plus its own Fabric-specific registration gap (no `BuiltinItemRendererRegistry`-equivalent wired up for
+  the new API yet).
 
 ## Project structure
 
