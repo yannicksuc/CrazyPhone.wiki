@@ -23,29 +23,58 @@ demand, never broadcast.
 ## Platform support
 
 One shared `src/main/java` tree, preprocessed per target by [Stonecutter](https://stonecutter.kikugie.dev/)
-(`//? if fabric` / `//? if neoforge`, plus per-version checks) into 5 build targets. NeoForge 1.21.1 is the
-primary development target; everything else is kept in sync with it.
+(`//? if fabric` / `//? if neoforge`, plus per-version checks) into 9 build targets.
 
-| | NeoForge 1.20.4 | NeoForge 1.21.1 | NeoForge 1.21.10 | Fabric 1.20.1 | Fabric 1.21.1 |
-|---|:---:|:---:|:---:|:---:|:---:|
-| Phone, messaging, contacts, groups | ✅ | ✅ | ✅ | — | ✅ |
-| Mayor election | ✅ | ✅ | ✅ | — | ✅ |
-| Native camera (capture/viewer/photo item/My Photos) | ✅ | ✅ | — *(pending)* | — | ✅ |
-| Sneak-presenting (hold a photo up, two-hand grip) | ✅ | ✅ | — *(pending)* | — | ✅ |
-| Voice calls & voice messages | ✅ *(SVC)* | ✅ *(SVC)* | ✅ *(SVC)* | — | — |
-| Soulbound enchantment | — | ✅ | ✅ | — | ✅ |
-| Runtime-configurable settings | ✅ | ✅ | ✅ | — | — |
+### Maintenance status
+
+Quick per-target answer to "is this still getting updates" - separate from the detailed per-feature table
+below.
+
+| Target | Status |
+|---|---|
+| NeoForge 1.21.1 | 🟢 Actively maintained - primary NeoForge target |
+| Fabric 1.21.1 | 🟢 Actively maintained - primary Fabric target |
+| NeoForge 26.1 | 🟢 Actively maintained |
+| Fabric 26.1 | 🟢 Actively maintained |
+| NeoForge 1.21.10 | ⚪ Frozen - unmaintained indefinitely (since 2026-09-03) |
+| NeoForge 1.20.4 | ⚪ Frozen - unmaintained indefinitely (since 2026-09-02), local builds only |
+| Fabric 1.20.1 | ⚪ Not functional - phone networking needs an API absent before 1.20.5, no active work planned |
+| NeoForge 26.2 | 🟡 Work in progress - doesn't compile yet |
+| Fabric 26.2 | 🟡 Work in progress - doesn't compile yet |
+
+Only the 🟢 targets get new features and bugfixes going forward.
+
+### Per-feature parity
+
+| | NeoForge 1.20.4 *(unmaintained)* | NeoForge 1.21.1 | NeoForge 1.21.10 *(unmaintained)* | NeoForge 26.1 | NeoForge 26.2 | Fabric 1.20.1 | Fabric 1.21.1 | Fabric 26.1 | Fabric 26.2 |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Phone, messaging, contacts, groups | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
+| Mayor election | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
+| Native camera (capture/viewer/photo item/My Photos) | ✅ | ✅ | — *(pending)* | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
+| Sneak-presenting (hold a photo up, two-hand grip) | ✅ | ✅ | — *(pending)* | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
+| Selfie mode (camera/arm/head on a selfie stick) | — | ✅ | — | ✅ | — *(pending)* | — | ✅ | ✅ | — *(pending)* |
+| Voice calls & voice messages | ✅ *(SVC)* | ✅ *(SVC)* | ✅ *(SVC)* | ✅ *(SVC)* | — *(pending)* | — | — | — | — |
+| Soulbound enchantment | — | ✅ | ✅ | ✅ | — *(pending)* | — | ✅ | — *(pending)* | — *(pending)* |
+| Runtime-configurable settings | ✅ | ✅ | ✅ | ✅ | — *(pending)* | — | — | — | — |
 
 - **NeoForge 1.21.10**'s camera and sneak-presenting features compile but don't work yet: Mojang reworked
-  both item rendering and the screenshot/texture APIs the native pipeline uses on that version, and
-  porting to the new APIs is a separate, tracked follow-up.
+  both item rendering and the screenshot/texture APIs the native pipeline uses on that version. This target
+  is now frozen/unmaintained, so this gap won't be revisited.
+- **NeoForge 26.1** compiles clean and is fully live-tested (native camera, sneak-presenting, selfie mode,
+  voice calls) - the newest fully-verified target.
+- **NeoForge 26.2** doesn't compile yet - blocked on the same item-rendering API migration 26.1 needed, not
+  yet finished for this node.
 - **Fabric 1.20.1** is a walking skeleton for now - the item exists and registers, but the phone's
   networking layer needs an API (`CustomPacketPayload`) that doesn't exist before 1.20.5, so none of the
   screens/messaging/camera work yet on that specific version.
 - **Fabric 1.21.1** has the core feature set, the native camera pipeline (including punch-to-shoot,
-  standalone capture, and My Photos), sneak-presenting, and the Soulbound enchantment - but no voice
-  calls/messages, since [Simple Voice Chat](https://modrepo.de/minecraft/voicechat) integration hasn't
-  been ported to Fabric yet.
+  standalone capture, and My Photos), sneak-presenting, selfie mode, and the Soulbound enchantment - but no
+  voice calls/messages, since [Simple Voice Chat](https://modrepo.de/minecraft/voicechat) integration
+  hasn't been ported to Fabric yet.
+- **Fabric 26.1** has full parity with NeoForge 26.1 on everything except voice calls/messages (same Fabric
+  SVC gap as 1.21.1).
+- **Fabric 26.1 / 26.2**'s remaining gap on the item-rendering rework and their own Fabric-specific
+  registration piece is tracked separately for 26.2; 26.1 itself is fully caught up.
 
 ## Project structure
 
@@ -62,18 +91,20 @@ CrazyPhone/
 │   ├── fabric/            Fabric entrypoints + per-loader registration glue
 │   ├── init/              Item/menu/screen/tab/sound/permission registration
 │   ├── item/              The Crazy Phone item and photo item, vanilla item models & inventory capability
-│   ├── mixin/             Cross-loader mixins (capture overlay input/rendering, sneak-presenting pose/hand-grip)
+│   ├── mixin/             Cross-loader mixins (capture overlay input/rendering, sneak-presenting and
+│   │                      selfie-mode pose/hand-grip, camera override)
 │   ├── network/           Client-server packets
 │   ├── procedures/        Gameplay logic (ported from the original mod, adapted to the new data layer)
 │   ├── utils/              Shared helpers (contacts, screen navigation, NBT/registry compat)
 │   ├── voicechat/         Optional Simple Voice Chat integration (NeoForge only)
 │   └── world/inventory/   Container menus backing each screen
-├── versions/                One Stonecutter subproject per build target (1.20.4, 1.21.1, 1.21.10,
-│                            1.20.1-fabric, 1.21.1-fabric) - each has its own gradle.properties pinning
-│                            that target's Minecraft/loader/dependency versions
-├── build.gradle.kts          Default build script - NeoForge targets
-├── build.fabric.gradle.kts    Build script used by the two "-fabric" subprojects (Fabric Loom)
-└── stonecutter.gradle.kts     Wires up the //? if fabric / //? if neoforge / //? if >=X.Y preprocessor
+├── versions/                One Stonecutter subproject per build target (1.20.4, 1.21.1, 1.21.10, 26.1,
+│                            26.2, 1.20.1-fabric, 1.21.1-fabric, 26.1-fabric, 26.2-fabric) - each has its
+│                            own gradle.properties pinning that target's Minecraft/loader/dependency versions
+├── build.gradle.kts            Default build script - NeoForge targets
+├── build.fabric.gradle.kts      Build script for the 1.20.1-fabric/1.21.1-fabric subprojects (Fabric Loom)
+├── build.fabric26.gradle.kts    Build script for the 26.1-fabric/26.2-fabric subprojects (a newer Loom)
+└── stonecutter.gradle.kts       Wires up the //? if fabric / //? if neoforge / //? if >=X.Y preprocessor
 ```
 
 Per-loader and per-version differences in the shared tree are handled with Stonecutter comment directives

@@ -66,3 +66,21 @@ the photo's resolution.
 This is a compiled-in, always-on visual feature - there's no toggle for it. On a dev build, the underlying
 3D transform (position, scale, rotation signs/offsets, hand-grip offsets) can be live-tuned in-game via the
 Fabric-only `/presentdebug` command; see [Commands § Debug](Commands#debug-fabric-dev-builds-only).
+
+## Selfie mode
+
+Hold the phone and press F5 to enter a dedicated selfie camera view - a fourth capture-mode state on top of
+vanilla's normal three, cycling back to first-person on a further press:
+
+- The phone extends on a selfie stick, held out in front of you. Drag the mouse to reframe the shot - the
+  stick starts angled at whatever direction you were already looking, rather than a fixed default.
+- Your arm and head visibly pose and track the shot in-world, both for yourself (first-person) and for
+  anyone else looking at you (third-person) - not just a camera trick, the pose is real.
+- The vanilla HUD (hotbar, crosshair, health, etc.) hides automatically while framing, and the item model
+  correctly swaps between what you see (holding the stick out) and what other players see.
+- Shooting and saving work exactly like the standalone Photo capture described above (see
+  [Configuration](Configuration) for the `photoFullMaxDimension`/`photoFullMaxUploadBytes` settings that
+  apply here too).
+
+Full parity between NeoForge and Fabric, on both actively maintained targets - see
+[Architecture § Platform support](Architecture#platform-support) for the current per-target breakdown.
