@@ -17,7 +17,7 @@ targeting both **NeoForge** and **Fabric**, across several Minecraft versions.
 - **[Building from source](Building-from-Source)** - Stonecutter subprojects, Gradle tasks, running tests
 - **[Commands](Commands)** - the full `/crazyphone` command tree
 - **[Configuration](Configuration)** - every config option, defaults, and permission nodes
-- **[Camera and Photos](Camera-and-Photos)** - capture overlay, My Photos gallery, sneak-presenting, the photo item
+- **[Camera and Photos](Camera-and-Photos)** - capture overlay, My Photos gallery, placeable photo frames, sneak-presenting, the photo item
 - **[Voice Calls and Messages](Voice-Calls-and-Messages)** - Simple Voice Chat integration
 - **[Mayor Election](Mayor-Election)** - the optional in-app election feature
 - **[Architecture](Architecture)** - why this mod exists, project structure, per-version/per-loader platform support

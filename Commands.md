@@ -40,6 +40,7 @@ See [Mayor Election](Mayor-Election) for how the feature itself works in-game.
 | `/crazyphone mayor candidate add <number>` | 4 | Register a phone number as a mayor candidate. |
 | `/crazyphone mayor candidate remove <number>` | 4 | Remove a mayor candidate. |
 | `/crazyphone mayor candidate program <number>` | 4 | Attach the image currently held in hand as that candidate's campaign poster. **NeoForge only** for now - simply not yet ported to Fabric. |
+| `/crazyphone cache clear [player]` | 4 | Wipe a player's local photo cache (RAM and disk both) - defaults to the command's own sender if no player is given. For troubleshooting a stuck or corrupted client-side cache without asking them to delete files by hand. |
 
 ## Debug (Fabric, dev builds only)
 

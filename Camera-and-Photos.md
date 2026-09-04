@@ -47,6 +47,27 @@ Right-clicking a saved photo item reopens the full-size viewer (Back / Save to I
 the photo always renders at the same visual **width** regardless of the photo's actual resolution -
 only the height adapts to the photo's aspect ratio.
 
+## Photo frames
+
+Right-click a photo item against any block surface to hang it as a placeable, resizable entity, sized to
+fit that surface - not just the top of a full block, the frame reads the target block's real shape, so it
+can sit flush against a slab or stair too. Works on walls, floor and ceiling alike, with correct orientation
+for every rotation.
+
+Right-click a placed frame to open a drag-select resize dialog:
+
+- Half-block precision selection, with two named corner handles (plus a double-click nearest-corner
+  shortcut) for growing/shrinking from either corner independently.
+- Click and drag *inside* the current selection to shift the whole frame without changing its size.
+- Grows up to a configurable max size (see [Configuration](Configuration)); the image always scales to fit
+  without cropping.
+- A small hotbar below the grid: **Rotate**, and a **Fullbright** toggle so the frame stays fully lit even
+  when mounted on a block that gives no light of its own (with a state-aware tooltip on hover).
+
+A single punch breaks a placed frame and drops the photo item; breaking with Silk Touch, or duplicating with
+a paper recipe, keeps the frame's chosen size for next time you place it. Floor/ceiling placements get a
+1-pixel-deep brown backing so they read as actually resting on the surface, instead of floating.
+
 ## Sneak-presenting
 
 Sneak while holding a photo item to hold it up in front of you with both hands, visible both to yourself
