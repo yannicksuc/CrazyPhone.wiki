@@ -24,8 +24,8 @@ targeting both **NeoForge** and **Fabric**, across several Minecraft versions.
 
 ## Quick facts
 
-- **Platforms**: NeoForge (1.20.4, 1.21.1, 1.21.10) and Fabric (1.20.1, 1.21.1). NeoForge 1.21.1 is the
-  primary development target; see [Architecture](Architecture#platform-support) for exactly what works
-  where today.
+- **Platforms**: NeoForge (1.20.4, 1.21.1, 1.21.10, 26.1, 26.2) and Fabric (1.20.1, 1.21.1, 26.1, 26.2).
+  NeoForge 1.21.1 and 26.1 are the primary development targets; see
+  [Architecture](Architecture#platform-support) for exactly what works where today.
 - **License**: All Rights Reserved.
 - **Source**: [github.com/yannicksuc/CrazyPhone](https://github.com/yannicksuc/CrazyPhone)

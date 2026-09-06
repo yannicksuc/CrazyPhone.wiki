@@ -5,7 +5,9 @@ which target before picking a version.
 
 ## NeoForge
 
-1. Install [NeoForge](https://neoforged.net/) for your target Minecraft version (1.20.4, 1.21.1, or 1.21.10).
+1. Install [NeoForge](https://neoforged.net/) for your target Minecraft version (1.21.1 or 26.1 are the
+   actively maintained ones - 1.20.4 and 1.21.10 still build locally but aren't published; 26.2 isn't
+   buildable yet).
 2. *(Optional)* Install **[Simple Voice Chat](https://modrepo.de/minecraft/voicechat)** into `mods/` for
    calls and voice messages. The mod loads and works normally without it - calls/voice messages are simply
    unavailable.
@@ -16,8 +18,8 @@ which target before picking a version.
 ## Fabric
 
 1. Install [Fabric Loader](https://fabricmc.net/) `0.16.9+` and
-   [Fabric API](https://modrinth.com/mod/fabric-api), matching your target Minecraft version (1.20.1 or
-   1.21.1).
+   [Fabric API](https://modrinth.com/mod/fabric-api), matching your target Minecraft version (1.21.1 or
+   26.1 are the actively maintained ones - 1.20.1 is a walking skeleton only; 26.2 isn't buildable yet).
 2. Drop the built `crazyphone-*.jar` for that version into `mods/`.
 3. Launch the game, obtain a Crazy Phone, and register a number.
 
