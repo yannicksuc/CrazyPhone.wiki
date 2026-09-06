@@ -20,11 +20,10 @@ which target before picking a version.
 1. Install [Fabric Loader](https://fabricmc.net/) `0.16.9+` and
    [Fabric API](https://modrinth.com/mod/fabric-api), matching your target Minecraft version (1.21.1 or
    26.1 are the actively maintained ones - 1.20.1 is a walking skeleton only; 26.2 isn't buildable yet).
-2. Drop the built `crazyphone-*.jar` for that version into `mods/`.
-3. Launch the game, obtain a Crazy Phone, and register a number.
-
-No Simple Voice Chat on Fabric yet - see [Architecture § Platform support](Architecture#platform-support)
-for what that means feature-wise.
+2. *(Optional)* Install **[Simple Voice Chat](https://modrepo.de/minecraft/voicechat)** into `mods/` for
+   calls and voice messages - supported on Fabric 1.21.1 and 26.1.
+3. Drop the built `crazyphone-*.jar` for that version into `mods/`.
+4. Launch the game, obtain a Crazy Phone, and register a number.
 
 ## First run
 

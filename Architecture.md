@@ -49,7 +49,7 @@ CrazyPhone/
 │   ├── network/           Client-server packets
 │   ├── procedures/        Gameplay logic (ported from the original mod, adapted to the new data layer)
 │   ├── utils/              Shared helpers (contacts, screen navigation, NBT/registry compat)
-│   ├── voicechat/         Optional Simple Voice Chat integration (NeoForge only)
+│   ├── voicechat/         Optional Simple Voice Chat integration
 │   └── world/inventory/   Container menus backing each screen
 ├── versions/                One Stonecutter subproject per build target (1.20.4, 1.21.1, 1.21.10, 26.1,
 │                            26.2, 1.20.1-fabric, 1.21.1-fabric, 26.1-fabric, 26.2-fabric) - each has its
@@ -81,5 +81,5 @@ must stay identical between files.
 ## Credits
 
 - **[Simple Voice Chat](https://modrepo.de/minecraft/voicechat)** by [henkelmax](https://github.com/henkelmax):
-  the voice engine calls and voice messages are built on top of (NeoForge only).
+  the voice engine calls and voice messages are built on top of.
 - Original `crazythings` project (also mine): source of the feature set and assets this mod ports and rebuilds.

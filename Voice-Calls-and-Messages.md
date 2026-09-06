@@ -1,9 +1,9 @@
 # Voice Calls and Messages
 
-**NeoForge only, optional.** Requires [Simple Voice Chat](https://modrepo.de/minecraft/voicechat)
+**Optional, on both loaders.** Requires [Simple Voice Chat](https://modrepo.de/minecraft/voicechat)
 installed on both client and server, matching version. The mod loads and works normally with Simple Voice
-Chat absent - calls and voice messages are simply unavailable, everything else works as normal. Not yet
-ported to Fabric - see [Architecture § Platform support](Architecture#platform-support).
+Chat absent - calls and voice messages are simply unavailable, everything else works as normal. See
+[Architecture § Platform support](Architecture#platform-support) for exactly which targets have this today.
 
 ## Voice calls
 
